@@ -53,7 +53,7 @@ The ARC-Embodied HDF5 dataset is the main artifact. Most users can
 use the dataset directly and do not need to install Isaac Sim, Isaac
 Lab, or run this repository.
 
-![ERA-Bench Sim: final table-camera frames of a solved demonstration and test for ARC task 4cd1b7b2.](source/era_bench/docs/assets/era_bench_sim_front.png)
+![ERA-Bench Sim: final table-camera frames of demonstrations for three ARC tasks.](source/era_bench/docs/assets/demonstration_examples.png)
 
 Each successful episode can contain:
 
