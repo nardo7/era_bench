@@ -110,10 +110,14 @@ environment, or build a new policy on top of it.
 Requirements:
 
 - Linux with a supported NVIDIA GPU and driver;
-- Isaac Sim and Isaac Lab (the current development environment uses Isaac Sim
-  5.1);
+- Isaac Sim 5.1.0 and Isaac Lab 2.3.0 (commit
+  `6acdd82a1633732d32bb575e3d792e34fdeb437e`), as used for dataset generation;
 - the Isaac Lab Mimic and cuRobo dependencies;
 - Git with submodule support.
+
+Follow the [Isaac Lab 2.3.0 installation guide](https://isaac-sim.github.io/IsaacLab/v2.3.0/source/setup/installation/index.html)
+for installation of both Isaac Lab and Isaac Sim, using the versions and Isaac
+Lab commit listed above.
 
 Clone the ERA-Bench Sim repository and initialize its `arc_utils` dependency:
 
